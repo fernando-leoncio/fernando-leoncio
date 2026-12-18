@@ -31,4 +31,4 @@ Crio **fluxos que atendem** e **sites que impressionam**. Sou desenvolvedor no *
 ## 📫 Contato
 
 - GitHub: [@fernando-leoncio](https://github.com/fernando-leoncio)
-- Outra conta: [@Fernando-Leon](https://github.com/Fernando-Leon)
+- Instagram: [@feernand.7](https://www.instagram.com/feernand.7/)
