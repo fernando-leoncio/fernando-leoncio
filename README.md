@@ -1,6 +1,8 @@
 # Olá, eu sou o Fernando 👋
 
-Estudante de **Engenharia de Software** na Uninter, desenvolvendo em **Java** e **Python** e apaixonado por **análise de dados**.
+Desenvolvedor no **VChat** e estudante de **Engenharia de Software** na Uninter. Trabalho com **Java** e **Python** e sou apaixonado por **análise de dados**.
+
+📍 Carpina, PE
 
 ## 🛠️ Tecnologias
 
@@ -17,6 +19,7 @@ Estudante de **Engenharia de Software** na Uninter, desenvolvendo em **Java** e 
 
 ## 🎯 Foco atual
 
+- Evoluir como desenvolvedor no VChat
 - Aprofundar Java e Python
 - Análise de dados
 - Construir projetos para o portfólio
@@ -24,3 +27,4 @@ Estudante de **Engenharia de Software** na Uninter, desenvolvendo em **Java** e 
 ## 📫 Contato
 
 - GitHub: [@feernando9855-ux](https://github.com/feernando9855-ux)
+- Outra conta: [@Fernando-Leon](https://github.com/Fernando-Leon)
