@@ -11,6 +11,9 @@ Crio **fluxos que atendem** e **sites que impressionam**. Sou desenvolvedor no *
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VChat](https://img.shields.io/badge/VChat-6C47FF?style=for-the-badge)
+![Fluxos de Atendimento](https://img.shields.io/badge/Fluxos_de_Atendimento-0A7E8C?style=for-the-badge)
+![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o-2E8B57?style=for-the-badge)
 
 ## 💼 O que eu faço
 
