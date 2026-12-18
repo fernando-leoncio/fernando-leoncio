@@ -15,7 +15,7 @@ Desenvolvedor no **VChat** e estudante de **Engenharia de Software** na Uninter.
 
 ## 📌 Projetos
 
-- **[Edu Fotografia – Landing Page](https://github.com/feernando9855-ux/-Edu-Fotografia-Landing-Page-)**: página responsiva em HTML5, CSS3 e JavaScript puro, com animações e efeitos visuais.
+- **[Edu Fotografia – Landing Page](https://github.com/fernando-leoncio/-Edu-Fotografia-Landing-Page-)**: página responsiva em HTML5, CSS3 e JavaScript puro, com animações e efeitos visuais.
 
 ## 🎯 Foco atual
 
@@ -26,5 +26,5 @@ Desenvolvedor no **VChat** e estudante de **Engenharia de Software** na Uninter.
 
 ## 📫 Contato
 
-- GitHub: [@feernando9855-ux](https://github.com/feernando9855-ux)
+- GitHub: [@fernando-leoncio](https://github.com/fernando-leoncio)
 - Outra conta: [@Fernando-Leon](https://github.com/Fernando-Leon)
