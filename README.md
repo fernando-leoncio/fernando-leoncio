@@ -23,7 +23,7 @@ Crio **fluxos que atendem** e **sites que impressionam**. Sou desenvolvedor no *
 
 ## 📌 Projetos
 
-- Novos projetos em breve. 🚀
+- **Zera**: app Android de educação, diagnóstico e organização financeira, para quem quer organizar dívidas e sair do vermelho. Feito com JavaScript, HTML, CSS e Java (WebView). _Repositório privado._
 
 ## 🎯 Foco atual
 
