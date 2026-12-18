@@ -23,7 +23,7 @@ Crio **fluxos que atendem** e **sites que impressionam**. Sou desenvolvedor no *
 
 ## 📌 Projetos
 
-- **[Edu Fotografia – Landing Page](https://fernando-leoncio.github.io/-Edu-Fotografia-Landing-Page-/)**: site responsivo em HTML5, CSS3 e JavaScript puro, com animações e efeitos visuais. ([código](https://github.com/fernando-leoncio/-Edu-Fotografia-Landing-Page-))
+- **[Edu Fotografia – Landing Page](https://fernando-leoncio.github.io/edu-fotografia-landing-page/)**: site responsivo em HTML5, CSS3 e JavaScript puro, com animações e efeitos visuais. ([código](https://github.com/fernando-leoncio/edu-fotografia-landing-page))
 
 ## 🎯 Foco atual
 
